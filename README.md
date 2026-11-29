@@ -65,11 +65,11 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ezxa21321/astrawebsite">astrawebsite</a></h3>
-      <p>Веб-сайт. Замени на своё описание.</p>
+      <p>Веб-сайт.</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ezxa21321/wallpapers-mp4">wallpapers-mp4</a></h3>
-      <p>Коллекция видеообоев в формате MP4. Замени на своё описание.</p>
+      <p>Коллекция видеообоев в формате MP4..</p>
     </td>
   </tr>
 </table>
