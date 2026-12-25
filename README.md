@@ -1,24 +1,19 @@
 <div align="center">
 
-```
-███████╗██╗  ██╗██╗  ██╗ █████╗
-╚════██║╚██╗██╔╝╚██╗██╔╝██╔══██╗
-    ██╔╝ ╚███╔╝  ╚███╔╝ ███████║
-   ██╔╝  ██╔██╗   ██╔╝  ██╔══██║
-   ██║  ██╔╝ ██╗ ██╔╝   ██║  ██║
-   ╚═╝  ╚═╝  ╚═╝ ╚═╝    ╚═╝  ╚═╝
-```
-
-**ezxa21321**
-
-<sub>BUILDING · BREAKING · LEARNING</sub>
+<img src="assets/nothing-profile.svg" alt="Animated ezxa21321 Nothing-style profile banner" width="100%">
 
 <br>
 
-![ezxa21321's GitHub stats](https://github-readme-stats.vercel.app/api?username=ezxa21321&show_icons=true&hide_title=true&hide_border=true&theme=dark&icon_color=ff2d55&text_color=f2f2f2&bg_color=000000)
+`BUILDING THINGS` &nbsp;·&nbsp; `BREAKING THINGS` &nbsp;·&nbsp; `LEARNING`
+
+<br><br>
+
+[![GITHUB](https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ezxa21321)
+&nbsp;
+![STATUS](https://img.shields.io/badge/STATUS-ONLINE-EA2839?style=for-the-badge&labelColor=111111)
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/ezxa21321)
+<sub>◉&nbsp; NOTHING BUT CODE &nbsp; · &nbsp; EST. 2025</sub>
 
 </div>
